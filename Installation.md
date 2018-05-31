@@ -1,3 +1,5 @@
+Translated via Google Translate from https://github.com/k0204/LuaIde/wiki/%E5%AE%89%E8%A3%85
+
 # 1. How to get LuaIde
 1. Download Visual Studio Code (vscode)
 1. Plug Center Search luaide (Author: kangping)
