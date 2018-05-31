@@ -1,5 +1,7 @@
 # LuaIde
 
+Translated via Google Translate from https://github.com/k0204/LuaIde/wiki/LuaIde%E4%BB%8B%E7%BB%8D
+
 luaIde is a plugin for lua developers based on vscode.
 
 ```
