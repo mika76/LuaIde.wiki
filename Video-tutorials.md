@@ -1,3 +1,7 @@
+Translated via Google Translate from https://github.com/k0204/LuaIde/wiki/%E8%A7%86%E9%A2%91%E6%95%99%E7%A8%8B
+
+**Note the videos are still in Chinese**
+
 1. LuaIde - Installation https://v.qq.com/x/page/q0385b2ipgl.html
 1. Download Lua debug files https://v.qq.com/x/page/t0385ky0bq6.html
 1. LuaIde mac debugging cocos https://v.qq.com/x/page/o0385pgruga.html
